@@ -27,6 +27,34 @@ footer{max-width:860px;margin:30px auto;padding:0 16px 30px;color:var(--mut);fon
 <main>
 <div class="note">آخر تحديث: <b id="upd"></b>. بنراجع العروض كل يوم. الأكواد والأسعار ممكن تتغير في أي وقت، اتأكد منها في صفحة المتجر قبل الشراء.</div>
 <h2>🔥 صفحات العروض الرسمية</h2>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>عروض وأكواد خصم مصر | نون وجوميا وأمازون مصر</title>
+<meta name="description" content="صفحة عروض مصر: روابط عروض نون وجوميا وأمازون مصر الرسمية وأكواد خصم مراجَعة، بتتحدّث كل يوم.">
+<style>
+:root{--bg:#f6f7fb;--card:#fff;--ink:#1b1f2a;--mut:#667085;--acc:#e11d48;--ok:#12805c}
+*{box-sizing:border-box}body{margin:0;font-family:Tahoma,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.7}
+header{background:#1b1f2a;color:#fff;padding:28px 16px;text-align:center}
+header h1{margin:0 0 6px;font-size:26px}header p{margin:0;color:#cbd2e0}
+main{max-width:860px;margin:0 auto;padding:16px}
+.note{background:#fff7e6;border:1px solid #f5d58a;border-radius:10px;padding:10px 14px;font-size:14px}
+h2{margin:26px 0 10px;font-size:20px}
+.grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}
+.card{background:var(--card);border-radius:12px;padding:14px;box-shadow:0 1px 3px #0001}
+.card h3{margin:0 0 6px;font-size:17px}.card p{margin:0 0 10px;color:var(--mut);font-size:14px}
+.btn{display:inline-block;background:var(--acc);color:#fff;text-decoration:none;padding:8px 16px;border-radius:8px;font-size:14px}
+.code{display:inline-block;direction:ltr;background:#eef2f7;border:1px dashed #98a2b3;border-radius:6px;padding:3px 10px;font-family:monospace;margin-left:8px;cursor:pointer}
+.empty{color:var(--mut);font-size:14px}
+footer{max-width:860px;margin:30px auto;padding:0 16px 30px;color:var(--mut);font-size:13px}
+</style>
+</head>
+<body>
+<header><h1>🛍️ عروض وأكواد خصم مصر</h1><p>عروض نون وجوميا وأمازون مصر — من المصادر الرسمية فقط</p></header>
+<main>
+<div class="note">آخر تحديث: <b id="upd"></b>. بنراجع العروض كل يوم. الأكواد والأسعار ممكن تتغير في أي وقت، اتأكد منها في صفحة المتجر قبل الشراء.</div>
+<h2>🔥 صفحات العروض الرسمية</h2>
 <div class="grid" id="stores"></div>
 <h2>🏬 عروض الهايبرماركت والبراندات الرسمية</h2>
 <div class="grid" id="brands"></div>
@@ -63,8 +91,9 @@ document.getElementById("upd").textContent=UPDATED;
 var s=document.getElementById("stores");
 STORES.forEach(function(x){var d=document.createElement("div");d.className="card";
  var h=document.createElement("h3");h.textContent=x.name;var p=document.createElement("p");p.textContent=x.desc;
+ var k=null;if(x.name==="نون مصر"){k=document.createElement("span");k.className="code";k.textContent="كود الخصم Soliman10";k.onclick=function(){navigator.clipboard&&navigator.clipboard.writeText("Soliman10")}}
  var a=document.createElement("a");a.className="btn";a.href=x.aff||x.url;a.target="_blank";a.rel="noopener sponsored";a.textContent="شوف العروض";
- d.append(h,p,a);s.appendChild(d)});
+ if(k){d.append(h,k,p,a)}else{d.append(h,p,a)}s.appendChild(d)});
 var b=document.getElementById("brands");
 BRANDS.forEach(function(x){var d=document.createElement("div");d.className="card";
  var h=document.createElement("h3");h.textContent=x.name;var p=document.createElement("p");p.textContent=x.desc;
