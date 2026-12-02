@@ -28,6 +28,8 @@ footer{max-width:860px;margin:30px auto;padding:0 16px 30px;color:var(--mut);fon
 <div class="note">آخر تحديث: <b id="upd"></b>. بنراجع العروض كل يوم. الأكواد والأسعار ممكن تتغير في أي وقت، اتأكد منها في صفحة المتجر قبل الشراء.</div>
 <h2>🔥 صفحات العروض الرسمية</h2>
 <div class="grid" id="stores"></div>
+<h2>🏬 عروض الهايبرماركت والبراندات الرسمية</h2>
+<div class="grid" id="brands"></div>
 <h2>🎟️ أكواد الخصم المراجَعة</h2>
 <div id="codes"><p class="empty">مفيش أكواد مؤكدة النهارده. بنضيف الكود هنا بعد ما نتأكد إنه شغال من المتجر نفسه.</p></div>
 </main>
@@ -43,6 +45,17 @@ var STORES=[
  {name:"جوميا مصر - Flash Sales",desc:"عروض الفلاش بتتغير على مدار اليوم.",url:"https://www.jumia.com.eg/flash-sales/",aff:null},
  {name:"أمازون مصر - عروض اليوم",desc:"صفحة Today's Deals الرسمية.",url:"https://www.amazon.eg/deals",aff:null}
 ];
+var BRANDS=[
+ {name:"كارفور مصر",desc:"صفحة عروض كارفور الرسمية: خصومات السوبر ماركت والإلكترونيات.",url:"https://www.carrefouregypt.com/mafegy/ar"},
+ {name:"سبينيس مصر",desc:"صفحة Weekly Deals الرسمية لعروض الأسبوع.",url:"https://spinneys-egypt.com/en/week-deals"},
+ {name:"هايبر وان",desc:"صفحة العروض الرسمية لهايبر وان.",url:"https://www.hyperone.com.eg/ar/deals"},
+ {name:"مترو ماركتس",desc:"صفحة العروض والتخفيضات الرسمية لمترو ماركتس.",url:"https://cmetro.metro-markets.com/promotions"},
+ {name:"بي.تك",desc:"صفحة عروض بي.تك الرسمية على الأجهزة والإلكترونيات.",url:"https://btech.com/ar/offers"},
+ {name:"راية شوب",desc:"صفحة أفضل عروض راية الرسمية.",url:"https://www.rayashop.com/ar/raya-shop-offers"},
+ {name:"تو بي 2B",desc:"صفحة عروض 2B الرسمية على الإلكترونيات والموبايلات.",url:"https://2b.com.eg/ar/offer.html"},
+ {name:"ماكس فاشن مصر",desc:"صفحة العروض الرسمية لماكس فاشن مصر.",url:"https://www.maxfashion.com/eg/en/offers"},
+ {name:"سنتر بوينت مصر",desc:"صفحة العروض الرسمية لسنتر بوينت مصر.",url:"https://www.centrepointstores.com/eg/en/offers"}
+];
 var CODES=[
  {store:"نون مصر",code:"Soliman10",url:"https://www.noon.com/egypt-ar/"}
 ];
@@ -52,6 +65,11 @@ STORES.forEach(function(x){var d=document.createElement("div");d.className="card
  var h=document.createElement("h3");h.textContent=x.name;var p=document.createElement("p");p.textContent=x.desc;
  var a=document.createElement("a");a.className="btn";a.href=x.aff||x.url;a.target="_blank";a.rel="noopener sponsored";a.textContent="شوف العروض";
  d.append(h,p,a);s.appendChild(d)});
+var b=document.getElementById("brands");
+BRANDS.forEach(function(x){var d=document.createElement("div");d.className="card";
+ var h=document.createElement("h3");h.textContent=x.name;var p=document.createElement("p");p.textContent=x.desc;
+ var a=document.createElement("a");a.className="btn";a.href=x.url;a.target="_blank";a.rel="noopener";a.textContent="شوف العروض";
+ d.append(h,p,a);b.appendChild(d)});
 if(CODES.length){var c=document.getElementById("codes");c.innerHTML="";var g=document.createElement("div");g.className="grid";
  CODES.forEach(function(x){var d=document.createElement("div");d.className="card";
   var h=document.createElement("h3");h.textContent=x.store;
