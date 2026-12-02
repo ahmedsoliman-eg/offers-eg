@@ -44,7 +44,7 @@ var STORES=[
  {name:"أمازون مصر - عروض اليوم",desc:"صفحة Today's Deals الرسمية.",url:"https://www.amazon.eg/deals",aff:null}
 ];
 var CODES=[
- {store:"نون مصر",code:"Soliman10",desc:"لوحة حملة نون تعرض كاش باك 10% بحد أقصى 75. صالح حتى 31 ديسمبر 2026 حسب اللوحة.",url:"https://www.noon.com/egypt-ar/",checked:"2026-12-02"}
+ {store:"نون مصر",code:"Soliman10",url:"https://www.noon.com/egypt-ar/"}
 ];
 document.getElementById("upd").textContent=UPDATED;
 var s=document.getElementById("stores");
@@ -54,9 +54,9 @@ STORES.forEach(function(x){var d=document.createElement("div");d.className="card
  d.append(h,p,a);s.appendChild(d)});
 if(CODES.length){var c=document.getElementById("codes");c.innerHTML="";var g=document.createElement("div");g.className="grid";
  CODES.forEach(function(x){var d=document.createElement("div");d.className="card";
-  var h=document.createElement("h3");h.textContent=x.store;var p=document.createElement("p");p.textContent=x.desc+" (اتراجع: "+x.checked+")";
+  var h=document.createElement("h3");h.textContent=x.store;
   var k=document.createElement("span");k.className="code";k.textContent=x.code;k.onclick=function(){navigator.clipboard&&navigator.clipboard.writeText(x.code)};
   var a=document.createElement("a");a.className="btn";a.href=x.url;a.target="_blank";a.rel="noopener sponsored";a.textContent="افتح المتجر";
-  d.append(h,p,k,a);g.appendChild(d)});c.appendChild(g)}
+  d.append(h,k,a);g.appendChild(d)});c.appendChild(g)}
 </script>
 </body></html>
