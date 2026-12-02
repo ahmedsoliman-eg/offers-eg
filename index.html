@@ -18,7 +18,6 @@ h2{margin:26px 0 10px;font-size:20px}
 .card h3{margin:0 0 6px;font-size:17px}.card p{margin:0 0 10px;color:var(--mut);font-size:14px}
 .btn{display:inline-block;background:var(--acc);color:#fff;text-decoration:none;padding:8px 16px;border-radius:8px;font-size:14px}
 .code{display:inline-block;direction:ltr;background:#eef2f7;border:1px dashed #98a2b3;border-radius:6px;padding:3px 10px;font-family:monospace;margin-left:8px;cursor:pointer}
-.tag{font-size:12px;color:var(--ok)}
 .empty{color:var(--mut);font-size:14px}
 footer{max-width:860px;margin:30px auto;padding:0 16px 30px;color:var(--mut);font-size:13px}
 </style>
@@ -27,10 +26,8 @@ footer{max-width:860px;margin:30px auto;padding:0 16px 30px;color:var(--mut);fon
 <header><h1>🛍️ عروض وأكواد خصم مصر</h1><p>عروض نون وجوميا وأمازون مصر — من المصادر الرسمية فقط</p></header>
 <main>
 <div class="note">آخر تحديث: <b id="upd"></b>. بنراجع العروض كل يوم. الأكواد والأسعار ممكن تتغير في أي وقت، اتأكد منها في صفحة المتجر قبل الشراء.</div>
-
 <h2>🔥 صفحات العروض الرسمية</h2>
 <div class="grid" id="stores"></div>
-
 <h2>🎟️ أكواد الخصم المراجَعة</h2>
 <div id="codes"><p class="empty">مفيش أكواد مؤكدة النهارده. بنضيف الكود هنا بعد ما نتأكد إنه شغال من المتجر نفسه.</p></div>
 </main>
@@ -47,7 +44,7 @@ var STORES=[
  {name:"أمازون مصر - عروض اليوم",desc:"صفحة Today's Deals الرسمية.",url:"https://www.amazon.eg/deals",aff:null}
 ];
 var CODES=[
- // مثال: {store:"نون",code:"XXXX",desc:"وصف الخصم",url:"https://...",checked:"2026-12-02"}
+ {store:"نون مصر",code:"Soliman10",desc:"لوحة حملة نون تعرض كاش باك 10% بحد أقصى 75. شروط الكود وأهليته غير مؤكدة وقد تختلف. راجع الشروط والسعر النهائي عند الدفع. صالح حتى 31 ديسمبر 2026 حسب اللوحة.",url:"https://www.noon.com/egypt-ar/",checked:"2026-12-02"}
 ];
 document.getElementById("upd").textContent=UPDATED;
 var s=document.getElementById("stores");
